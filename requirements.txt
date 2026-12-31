@@ -1,0 +1,19 @@
+# 一键安装全部依赖
+# 推荐 Python 3.9+
+
+pyautogui>=0.9.54
+mss>=9.0.1
+opencv-python>=4.8.0
+Pillow>=10.0.0
+numpy>=1.24.0
+
+# 可选：用于 ESC 全局热键退出；不装也能用 Ctrl+C 或鼠标左上角兜底
+keyboard>=0.13.5
+
+# 可选：OCR 手牌识别（读卡牌类型/名字/费用/能量）；不装自动退回盲打模式
+rapidocr_onnxruntime>=1.3.0
+
+# 可选：战斗指标趋势图（python stats_summary.py --chart）；不装只出文本汇总
+# 查证记录（2026-12-01）：包名 matplotlib，PyPI 存在（pip index 最新 3.11.2），
+# 维护者为 Matplotlib Development Team（matplotlib.org），知名活跃开源项目
+matplotlib>=3.7.0

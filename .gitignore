@@ -1,0 +1,47 @@
+# ===== Python 缓存 =====
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# ===== 运行日志 / 调试产物（每次跑都会重新生成） =====
+bot.log
+*.log
+
+# 调试截屏（watch_*.png / diag_*.png / ocr_debug.png / silent_dump.png 等）
+*.png
+!templates/**/*.png
+!templates/**/*.PNG
+
+# 其它调试一次性文件
+game_region.txt
+silent_dump.txt
+verify_screenshot.png
+ocr_debug.png
+
+# ===== 虚拟环境 =====
+venv/
+.venv/
+env/
+
+# ===== IDE / 编辑器本地状态（不分享给协作者） =====
+.codebuddy/
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ===== 系统文件 =====
+desktop.ini
+
+# 本地运行记录和配置
+.env
+.env.*
+*.jsonl
+*.log
+bot_std*.txt
+stats_summary.md
+stability_report.md
+!debug_battle.png
